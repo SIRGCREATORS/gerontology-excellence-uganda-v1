@@ -1,0 +1,474 @@
+
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gerontology Excellence Uganda Ltd Ministries</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&amp;family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+
+<link href="https://cdn.tailwindcss.com?plugins=forms,container-queries" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+<script src="script.js"></script>
+<link rel="stylesheet" href="styles.css"/>
+
+</head>
+
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+
+<!-- TopNavBar -->
+<header class="fixed top-0 z-50 w-full bg-surface shadow-sm relative">
+
+<div class="flex justify-between items-center w-full px-4 py-3 max-w-container-max mx-auto md:px-8 md:py-4">
+
+<div class="flex items-center gap-4">
+
+<img class="site-logo" src="Images/geroex-official-logo.png" alt="GEROEX Global official logo" />
+
+<h1 class="site-brand"><span>Gerontology Excellence</span><small>Uganda Ltd Ministries</small></h1>
+
+</div>
+
+<button id="mobile-menu-button" class="xl:hidden inline-flex items-center justify-center rounded-lg border border-outline/20 p-2 text-on-surface hover:bg-surface-container-high transition-colors" aria-expanded="false" aria-controls="mobile-menu">
+<span class="material-symbols-outlined">menu</span>
+</button>
+
+<nav id="mobile-menu" class="hidden absolute top-full left-0 right-0 bg-surface shadow-lg border-t border-surface-container-high xl:static xl:flex xl:shadow-none xl:border-none xl:bg-transparent px-4 py-4 xl:px-0 xl:py-0">
+
+<div class="flex flex-col gap-4 xl:flex-row xl:items-center xl:gap-8 w-full">
+
+<a class="font-body-lg text-body-lg text-secondary border-b-2 border-secondary pb-1" href="index.html" aria-current="page">Home</a>
+
+<a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="training.html">Training</a>
+
+<a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="registration.html">Registration</a>
+
+<a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="payments.html">Payments</a>
+
+<a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="gallery.html">Gallery</a>
+
+<a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="library.html">Library</a>
+
+<a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="About.html">About Us</a>
+
+<div class="flex items-center gap-4 xl:hidden">
+
+<span class="material-symbols-outlined text-primary cursor-pointer">search</span>
+
+<a href="registration.html" class="bg-secondary text-on-secondary px-6 py-2 rounded-lg font-label-lg active:scale-95 transition-transform">Registration</a>
+
+</div>
+</div>
+</nav>
+
+<div class="hidden xl:flex items-center gap-6">
+
+<span class="material-symbols-outlined text-primary cursor-pointer">search</span>
+
+<a href="registration.html" class="bg-secondary text-on-secondary px-6 py-2 rounded-lg font-label-lg active:scale-95 transition-transform">Registration</a>
+
+</div>
+</div>
+</header>
+
+<main class="pt-12 md:pt-24">
+
+<!-- Hero Section -->
+<section class="relative min-h-[72vh] md:min-h-[921px] flex items-start md:items-center justify-center px-margin-mobile md:px-gutter">
+
+<div class="absolute inset-0 z-0 overflow-hidden">
+
+<!-- HERO PHOTO SLIDESHOW -->
+<!-- HERO PHOTO SLIDESHOW -->
+<div id="hero-slideshow" class="absolute inset-0">
+
+    <div class="hero-slide active" style="background-image: url('Images/photo1.jpeg');"></div>
+    <div class="hero-slide" style="background-image: url('Images/photo2.jpeg');"></div>
+    <div class="hero-slide" style="background-image: url('Images/photo3.jpeg');"></div>
+    <div class="hero-slide" style="background-image: url('Images/photo4.jpeg');"></div>
+    <div class="hero-slide" style="background-image: url('Images/photo6.jpeg');"></div>
+    <div class="hero-slide" style="background-image: url('Images/photo10.jpeg');"></div>
+    <div class="hero-slide" style="background-image: url('Images/photo11.jpeg');"></div>
+    <div class="hero-slide" style="background-image: url('Images/photo12.jpeg');"></div>
+    <div class="hero-slide" style="background-image: url('Images/photo14.jpeg');"></div>
+    <div class="hero-slide" style="background-image: url('Images/photo17.jpeg');"></div>
+
+</div>
+
+<!-- EXISTING GRADIENT OVERLAY -->
+<div class="absolute inset-0 bg-gradient-to-r from-primary/90 to-primary/40 z-10"></div>
+
+<!-- SLIDESHOW ARROWS -->
+<button id="hero-prev" class="hero-arrow hero-prev" aria-label="Previous photograph">&#10094;</button>
+
+<button id="hero-next" class="hero-arrow hero-next" aria-label="Next photograph">&#10095;</button>
+
+<!-- SLIDESHOW DOTS -->
+<div id="hero-dots" class="hero-dots">
+
+<button class="hero-dot active" aria-label="Show photograph 1"></button>
+
+<button class="hero-dot" aria-label="Show photograph 2"></button>
+
+<button class="hero-dot" aria-label="Show photograph 3"></button>
+
+</div>
+
+</div>
+
+<div class="relative z-20 max-w-container-max mx-auto grid md:grid-cols-1 items-center gap-12">
+
+<div class="text-white space-y-6">
+
+<div class="inline-flex items-center gap-2 bg-secondary/20 border border-secondary/30 px-4 py-1 rounded-full text-secondary-fixed">
+<span class="material-symbols-outlined text-[18px]">school</span>
+<span class="text-label-md">Affiliated with Makerere University</span>
+</div>
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg leading-tight text-balance">Welcome to Gerontology Excellence Uganda Ltd Ministries.</h2>
+<p class="font-body-lg text-body-lg max-w-lg opacity-90">Adding Life to Years, Not Just Years to Life.
+
+We believe longer life should mean better life. At Gerontology Excellence, we advocate for holistic excellence among senior citizens aged 50 and above, retirees and people across all generations.
+
+We believe ageing should not mean becoming irrelevant, isolated, frail or lonely, but rather an opportunity for meaningful relationships, personal growth, continued participation and contribution to society.
+
+We inspire and facilitate opportunities for older persons to remain active, connected, valued and relevant in personal, social, economic and governance spaces.
+
+Because we add life to years, not merely years to life.</p>
+<div class="flex flex-wrap gap-4 pt-4">
+<a href="training.html" class="bg-secondary text-white px-8 py-4 rounded-xl font-label-lg text-lg hover:shadow-xl transition-shadow active:scale-95 inline-flex items-center justify-center">Discover Our Programs</a>
+<button class="bg-white/10 backdrop-blur-md border border-white/20 text-white px-8 py-4 rounded-xl font-label-lg text-lg hover:bg-white/20 transition-all active:scale-95">Learn More</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Vision and Mission -->
+<section class="py-12 md:py-16 bg-surface-container">
+  <div class="max-w-6xl mx-auto px-gutter grid md:grid-cols-2 gap-8">
+    <article class="glass-card p-8 md:p-12 rounded-3xl space-y-5 border-t-8 border-secondary bg-white shadow-2xl text-center">
+      <span class="inline-flex items-center gap-2 text-secondary font-label-lg uppercase tracking-widest">
+        <span class="material-symbols-outlined" aria-hidden="true">visibility</span>
+        Our Vision
+      </span>
+      <h2 class="font-headline-lg text-headline-lg text-primary">A longer life should be a better life.</h2>
+      <p class="text-on-surface-variant font-body-lg">We globally advocate for holistic excellence among senior citizens aged 50 and above and retirees, in pursuit of formidable longer life experiences for all age groups.</p>
+      <p class="pt-4 border-t border-outline-variant font-label-lg text-primary">Adding life to years, not just years to life.</p>
+    </article>
+    <article class="glass-card p-8 md:p-12 rounded-3xl space-y-5 border-t-8 border-primary bg-white shadow-2xl text-center">
+      <span class="inline-flex items-center gap-2 text-secondary font-label-lg uppercase tracking-widest">
+        <span class="material-symbols-outlined" aria-hidden="true">diversity_3</span>
+        Our Mission
+      </span>
+      <h2 class="font-headline-lg text-headline-lg text-primary">Building fellowship and connection.</h2>
+      <p class="text-on-surface-variant font-body-lg">We inspire, initiate and facilitate smaller senior citizen cell-group fellowships at places of worship, and Comredships (but not cliques) at workplaces and within communities.</p>
+      <p class="pt-4 border-t border-outline-variant font-label-lg text-primary">We believe in being small enough to care and big enough to celebrate.</p>
+    </article>
+  </div>
+</section>
+
+<!-- Five Phrase Marketing Niche -->
+<section class="py-20 bg-surface-container">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="five-principles-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-8">
+<div class="lg:col-span-2 p-10 bg-white rounded-xl card-shadow border-t-4 border-secondary text-center space-y-4 hover-lift">
+<span class="material-symbols-outlined text-secondary text-5xl" style="font-variation-settings: 'FILL' 1;">fitness_center</span>
+<h3 class="font-headline-lg text-headline-lg text-primary">Refuse to be frail.</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Reclaiming physical autonomy through movement and strength-focused gerontology.</p>
+</div>
+<div class="lg:col-span-2 p-10 bg-white rounded-xl card-shadow border-t-4 border-primary text-center space-y-4 hover-lift">
+<span class="material-symbols-outlined text-primary text-5xl" style="font-variation-settings: 'FILL' 1;">groups</span>
+<h3 class="font-headline-lg text-headline-lg text-primary">Refuse to be isolated.</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Building a formidable community where every voice anchors a shared legacy.</p>
+</div>
+<div class="lg:col-span-2 p-10 bg-white rounded-xl card-shadow border-t-4 border-tertiary-container text-center space-y-4 hover-lift">
+<span class="material-symbols-outlined text-tertiary-container text-5xl" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<h3 class="font-headline-lg text-headline-lg text-primary">Refuse to be lonely.</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Fostering deep-rooted fellowships that celebrate the abundance of wisdom.</p>
+</div>
+<div class="lg:col-span-2 p-10 bg-white rounded-xl card-shadow border-t-4 border-secondary text-center space-y-4 hover-lift">
+<span class="material-symbols-outlined text-secondary text-5xl" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+<h3 class="font-headline-lg text-headline-lg text-primary">Refuse to be irrelevant.</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Keep sharing your experience, skills, and wisdom in your community and across generations.</p>
+</div>
+<div class="lg:col-span-2 p-10 bg-white rounded-xl card-shadow border-t-4 border-primary text-center space-y-4 hover-lift">
+<span class="material-symbols-outlined text-primary text-5xl" style="font-variation-settings: 'FILL' 1;">history_edu</span>
+<h3 class="font-headline-lg text-headline-lg text-primary">Never allow to be forgotten.</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Honor every person's story, contribution, and legacy for generations to come.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- The 4D Principles Bento Grid -->
+<section class="py-24 px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+<div class="text-center mb-16 space-y-4">
+<span class="text-secondary font-label-lg uppercase tracking-widest">Our Foundation</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">The 4D Principles of Excellence</h2>
+</div>
+<div class="bento-grid">
+<!-- Desirous -->
+<div class="col-span-12 md:col-span-7 bg-white p-12 rounded-[32px] shadow-sm hover:shadow-md transition-shadow border border-surface-container-high group">
+<div class="w-16 h-16 bg-secondary-container/20 text-secondary rounded-2xl flex items-center justify-center mb-8 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl icon-filled">favorite</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Desirous</h3>
+<p class="font-body-md text-on-surface-variant mb-6">A deep-seated passion for continued relevance and the drive to contribute meaningfully to society's evolving landscape.</p>
+<div class="h-48 rounded-2xl bg-surface-container-low overflow-hidden desirous-image" data-alt="A cinematic, shallow depth of field shot of a group of seniors engaged in a passionate discussion around a mahogany table, sunbeams filtering through a window, corporate and professional atmosphere."></div>
+</div>
+<!-- Decided -->
+<div class="col-span-12 md:col-span-5 bg-primary text-white p-12 rounded-[32px] shadow-lg relative overflow-hidden group">
+
+<div class="relative z-10">
+<div class="w-16 h-16 bg-white/10 backdrop-blur-md text-primary-fixed rounded-2xl flex items-center justify-center mb-8">
+<span class="material-symbols-outlined text-4xl">ads_click</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">Decided</h3>
+<p class="font-body-md opacity-80 mb-6">The unwavering choice to step out of the shadows of retirement into the light of renewed leadership and influence.</p>
+<a class="inline-flex items-center gap-2 text-primary-fixed hover:gap-4 transition-all" href="#">Learn how <span class="material-symbols-outlined">arrow_forward</span></a>
+</div>
+</div>
+<!-- Determined -->
+<div class="col-span-12 md:col-span-5 bg-tertiary-container text-white p-12 rounded-[32px] shadow-sm group">
+<div class="w-16 h-16 bg-tertiary text-tertiary-fixed rounded-2xl flex items-center justify-center mb-8">
+<span class="material-symbols-outlined text-4xl">fitness_center</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-tertiary-fixed mb-4">Determined</h3>
+<p class="font-body-md text-tertiary-fixed/80">The grit to overcome stereotypes and the resilience to build a legacy that transcends generational boundaries.</p>
+</div>
+<!-- Disciplined -->
+<div class="col-span-12 md:col-span-7 bg-surface-container-high p-12 rounded-[32px] shadow-sm border border-outline/10 flex flex-col md:flex-row gap-8 items-center">
+<div class="flex-1">
+<div class="w-16 h-16 bg-primary text-on-primary rounded-2xl flex items-center justify-center mb-8">
+<span class="material-symbols-outlined text-4xl">timer</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Disciplined</h3>
+<p class="font-body-md text-on-surface-variant">Consistent pursuit of health, wealth, and spiritual growth through structured daily practices and communal accountability.</p>
+</div>
+<div class="w-full md:w-64 h-64 rounded-full bg-white flex items-center justify-center p-4 border-8 border-secondary/10">
+<div class="w-full h-full rounded-full overflow-hidden workspace-image" data-alt="A top-down stylized shot of a senior's workspace with a leather journal, an elegant pen, and a high-end watch, representing discipline and refined structure."></div>
+</div>
+</div>
+</div>
+</section>
+<section id="why-join-geroex" class="py-24 bg-surface-container-low">
+  <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+    <div class="max-w-3xl mx-auto text-center mb-14">
+      <span class="text-secondary font-label-lg uppercase tracking-widest">Purpose, dignity, participation</span>
+      <h2 class="font-headline-lg text-headline-lg text-primary mt-3 mb-5">Why Join GEROEX?</h2>
+      <p class="font-body-md text-on-surface-variant">Joining GEROEX means becoming part of a movement that believes ageing should be accompanied by purpose, dignity, participation and fulfilment.</p>
+    </div>
+    <div id="why-join-carousel" class="max-w-3xl mx-auto" role="region" aria-label="Reasons to join GEROEX" aria-roledescription="carousel">
+      <div id="why-join-deck" class="why-join-deck" aria-live="polite">
+      <article class="why-join-card is-active bg-white rounded-2xl p-8 md:p-10 shadow-sm border-t-4 border-secondary" aria-hidden="false">
+        <h3 class="font-headline-md text-headline-md text-primary mb-3">Be valued for your experience</h3>
+        <p class="text-on-surface-variant">Your knowledge, skills and life lessons remain valuable and can inspire others.</p>
+      </article>
+      <article class="why-join-card bg-white rounded-2xl p-8 md:p-10 shadow-sm border-t-4 border-primary" aria-hidden="true">
+        <h3 class="font-headline-md text-headline-md text-primary mb-3">Build meaningful relationships</h3>
+        <p class="text-on-surface-variant">Connect with people who share similar interests, experiences and aspirations, creating friendships and a sense of belonging.</p>
+      </article>
+      <article class="why-join-card bg-white rounded-2xl p-8 md:p-10 shadow-sm border-t-4 border-tertiary-container" aria-hidden="true">
+        <h3 class="font-headline-md text-headline-md text-primary mb-3">Remain socially connected</h3>
+        <p class="text-on-surface-variant">Participate in fellowships, Comredships and community activities that encourage interaction and discourage loneliness and isolation.</p>
+      </article>
+      <article class="why-join-card bg-white rounded-2xl p-8 md:p-10 shadow-sm border-t-4 border-secondary" aria-hidden="true">
+        <h3 class="font-headline-md text-headline-md text-primary mb-3">Discover opportunities after retirement</h3>
+        <p class="text-on-surface-variant">Explore ways to remain productive, engaged and economically active, regardless of age.</p>
+      </article>
+      <article class="why-join-card bg-white rounded-2xl p-8 md:p-10 shadow-sm border-t-4 border-primary" aria-hidden="true">
+        <h3 class="font-headline-md text-headline-md text-primary mb-3">Continue contributing to society</h3>
+        <p class="text-on-surface-variant">Take part in social, economic and governance activities where your experience and ideas can make a difference.</p>
+      </article>
+      <article class="why-join-card bg-white rounded-2xl p-8 md:p-10 shadow-sm border-t-4 border-tertiary-container" aria-hidden="true">
+        <h3 class="font-headline-md text-headline-md text-primary mb-3">Become an agent of peace</h3>
+        <p class="text-on-surface-variant">Participate in G'ADR and use your wisdom and experience to help settle disputes within families and communities.</p>
+      </article>
+      <article class="why-join-card bg-white rounded-2xl p-8 md:p-10 shadow-sm border-t-4 border-secondary" aria-hidden="true">
+        <h3 class="font-headline-md text-headline-md text-primary mb-3">Develop new skills</h3>
+        <p class="text-on-surface-variant">Engage in learning, training and personal development opportunities that encourage lifelong growth.</p>
+      </article>
+      <article class="why-join-card bg-white rounded-2xl p-8 md:p-10 shadow-sm border-t-4 border-primary" aria-hidden="true">
+        <h3 class="font-headline-md text-headline-md text-primary mb-3">Promote intergenerational understanding</h3>
+        <p class="text-on-surface-variant">Share experiences with younger generations while learning from their ideas, perspectives and innovations.</p>
+      </article>
+      <article class="why-join-card bg-white rounded-2xl p-8 md:p-10 shadow-sm border-t-4 border-tertiary-container" aria-hidden="true">
+        <h3 class="font-headline-md text-headline-md text-primary mb-3">Find renewed purpose</h3>
+        <p class="text-on-surface-variant">Discover that life after 50 can be an opportunity for new beginnings, meaningful pursuits and personal fulfilment.</p>
+      </article>
+      <article class="why-join-card bg-white rounded-2xl p-8 md:p-10 shadow-sm border-t-4 border-secondary" aria-hidden="true">
+        <h3 class="font-headline-md text-headline-md text-primary mb-3">Participate in community development</h3>
+        <p class="text-on-surface-variant">Get involved in initiatives that promote social responsibility, inclusion and the well-being of older persons.</p>
+      </article>
+      <article class="why-join-card bg-white rounded-2xl p-8 md:p-10 shadow-sm border-t-4 border-primary" aria-hidden="true">
+        <h3 class="font-headline-md text-headline-md text-primary mb-3">Explore new interests and talents</h3>
+        <p class="text-on-surface-variant">Retirement and advancing age need not limit your ability to discover, create, learn and achieve.</p>
+      </article>
+      <article class="why-join-card bg-white rounded-2xl p-8 md:p-10 shadow-sm border-t-4 border-tertiary-container" aria-hidden="true">
+        <h3 class="font-headline-md text-headline-md text-primary mb-3">Be a voice for older persons</h3>
+        <p class="text-on-surface-variant">Support advocacy for dignity, inclusion, recognition and meaningful participation in society.</p>
+      </article>
+      <article class="why-join-card bg-white rounded-2xl p-8 md:p-10 shadow-sm border-t-4 border-secondary" aria-hidden="true">
+        <h3 class="font-headline-md text-headline-md text-primary mb-3">Enjoy the strength of belonging</h3>
+        <p class="text-on-surface-variant">Be part of a community that is small enough to care and big enough to celebrate.</p>
+      </article>
+      <article class="why-join-card bg-white rounded-2xl p-8 md:p-10 shadow-sm border-t-4 border-primary" aria-hidden="true">
+        <h3 class="font-headline-md text-headline-md text-primary mb-3">Contribute to better ageing experiences</h3>
+        <p class="text-on-surface-variant">Help shape a society where growing older is respected, supported and celebrated.</p>
+      </article>
+      <article class="why-join-card bg-white rounded-2xl p-8 md:p-10 shadow-sm border-t-4 border-tertiary-container" aria-hidden="true">
+        <h3 class="font-headline-md text-headline-md text-primary mb-3">Experience life beyond retirement</h3>
+        <p class="text-on-surface-variant">See your later years not as a closing chapter, but as another opportunity to live meaningfully.</p>
+      </article>
+      </div>
+      <div class="why-join-controls">
+        <button id="why-join-previous" type="button" aria-label="Previous reason to join">Previous</button>
+        <span id="why-join-position" aria-live="polite">1 of 15</span>
+        <button id="why-join-next" type="button" aria-label="Next reason to join">Next</button>
+        <button id="why-join-toggle" type="button" aria-pressed="true">Pause</button>
+      </div>
+    </div>
+    <div class="mt-10 rounded-2xl bg-primary p-8 md:p-10 text-center text-white">
+      <p class="font-body-lg text-body-lg max-w-4xl mx-auto">Join GEROEX because your age does not diminish your worth, your experience does not lose its value, and your contribution to society is not over.</p>
+      <p class="mt-5 font-headline-md text-secondary-fixed">GEROEX: Adding Life to Years, Not Just Years to Life.</p>
+    </div>
+  </div>
+</section>
+<!-- Programs Overview -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div class="max-w-xl">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">About G'ADR</h2>
+<p class="font-body-md text-on-surface-variant">Learn how Gerontology and dispute resolution come together to support older adults.</p>
+</div>
+<button class="flex items-center gap-2 text-secondary font-label-lg group">
+                        View Program Catalog <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</button>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- G'ADR -->
+<div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group flex flex-col">
+<div class="h-64 relative">
+<div class="w-full h-full bg-cover bg-center urban-farming-image" style="background-image: url('Images/trainings.jpg');" data-alt="A facilitator leads a training session for participants"></div>
+<div class="absolute top-4 left-4 bg-primary text-white text-label-md px-3 py-1 rounded-full">G'ADR</div>
+</div>
+<div class="p-8 flex-1 flex flex-col">
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Trainings</h3>
+<p class="font-body-md text-on-surface-variant mb-6 flex-1">Learn how Gerontology and dispute resolution come together to support older adults.</p>
+<button class="w-full py-3 border-2 border-primary text-primary rounded-xl font-label-lg hover:bg-primary hover:text-white transition-colors">Learn More</button>
+</div>
+</div>
+<!-- Purpose of the Program -->
+<div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group flex flex-col">
+<div class="h-64 relative">
+<div class="w-full h-full bg-cover bg-center fellowships-image" data-alt="A warm, inviting community space with seniors engaged in a book club or collaborative learning. Soft, golden hour lighting, tactile textures, communal vibe."></div>
+<div class="absolute top-4 left-4 bg-secondary text-white text-label-md px-3 py-1 rounded-full">Fellowships</div>
+</div>
+<div class="p-8 flex-1 flex flex-col">
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Purpose of the Program</h3>
+<p class="font-body-md text-on-surface-variant mb-6 flex-1">This program prepares arbitrators and mediators to resolve disputes affecting the elderly and helps build inclusive, safe communities with specialized knowledge in geriatrics and conflict management</p>
+<button class="w-full py-3 border-2 border-secondary text-secondary rounded-xl font-label-lg hover:bg-secondary hover:text-white transition-colors"> Explore </button>
+</div>
+</div>
+<!-- Benefits -->
+<div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group flex flex-col">
+<div class="h-64 relative">
+<div class="w-full h-full bg-cover bg-center" style="background-image: url('Images/gadr-benefits.jpeg');" data-alt="A group of community and program members gather for a photograph in a meeting room"></div>
+</div>
+<div class="p-8 flex-1 flex flex-col">
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Benefits of Becoming a G'ADR Arbitrator/Mediator</h3>
+<p class="font-body-md text-on-surface-variant mb-6 flex-1">Enhanced mediation skills, Specialized gerontology knowledge, Recognition as a trained dispute resolver, More effective, compassionate service delivery.</p>
+<button class="w-full py-3 border-2 border-tertiary text-tertiary rounded-xl font-label-lg hover:bg-tertiary hover:text-white transition-colors">Get Growing</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Affiliation Highlight -->
+<section class="py-24 px-margin-mobile">
+<div class="max-w-4xl mx-auto glass-card rounded-[40px] p-12 text-center border-2 border-primary/5">
+<div class="flex justify-center mb-8">
+<div class="w-24 h-24 bg-surface-container rounded-full flex items-center justify-center p-4">
+<img class="w-full grayscale hover:grayscale-0 transition-all" data-alt="The official, dignified crest of Makerere University, rendered in a crisp, professional vector style that emphasizes tradition and academic excellence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrm8FwjL2JTk3qKvwPVADuSSCnEi9g9Z-FVytdiiKsjSnxbWSCGAfVXTp9Qw-JruIBtw1rK-hgNaa32M05RhuS8iEKDoBtGwf7P-vtIf-ToKqFE6np9yuF2gR59jc7GlUDNMqccPxGbJKNoc4qEHfwmftDzbsEFjYurA7s1pbsOrD6OzHLgGj8MjhgeS_lNU1GQYtf2m0gaQd2MPD1BT296hEtIYM7mfQofA2g6T_LGaLjtxfzFmR0Gs4iGiREYXeKctRVPQnHpsk"/>
+</div>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6">A Legacy of Academic Partnership</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8">
+                    Our curriculum and programs are developed in close collaboration with volunteer staff from Makerere University, drawing on shared knowledge and experience.
+                </p>
+<div class="inline-flex items-center gap-4 text-primary font-label-lg">
+<span>Research Partnership</span>
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span>Professional Certification</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary py-32 text-white relative overflow-hidden">
+  <div class="absolute -right-24 -top-24 w-96 h-96 bg-secondary/20 blur-[100px] rounded-full"></div>
+  <div class="absolute -left-24 -bottom-24 w-96 h-96 bg-primary-container/40 blur-[100px] rounded-full"></div>
+  <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter relative z-10">
+    <div class="max-w-3xl mx-auto text-center space-y-8">
+      <div class="flex flex-col items-center gap-4">
+        <div class="flex items-center gap-3">
+          <img class="site-logo site-logo-footer" src="Images/geroex-official-logo.png" alt="GEROEX Global official logo" />
+          <div class="site-brand site-brand-footer"><span>Gerontology Excellence</span><small>Uganda Ltd Ministries</small></div>
+        </div>
+        <p class="font-body-md max-w-lg opacity-80">Empowering wisdom, renewing purpose, and advocating for a dignified aging experience across Africa.</p>
+      </div>
+      <nav class="flex flex-wrap justify-center gap-8">
+        <a class="font-body-md text-white/80 hover:text-white underline transition-all focus:ring-3 ring-secondary rounded-sm px-1" href="#">Privacy Policy</a>
+        <a class="font-body-md text-white/80 hover:text-white underline transition-all focus:ring-3 ring-secondary rounded-sm px-1" href="#">Terms of Service</a>
+        <a class="font-body-md text-white/80 hover:text-white underline transition-all focus:ring-3 ring-secondary rounded-sm px-1" href="https://www.mak.ac.ug/" target="_blank" rel="noopener noreferrer">Makerere University</a>
+        <a class="font-body-md text-white/80 hover:text-white underline transition-all focus:ring-3 ring-secondary rounded-sm px-1" href="#">Contact Us</a>
+        <a class="font-body-md text-white/80 hover:text-white underline transition-all focus:ring-3 ring-secondary rounded-sm px-1" href="#">Resources</a>
+      </nav>
+      <div class="flex gap-6 mt-4 justify-center">
+        <a class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary hover:text-white transition-colors" href="#">
+          <span class="material-symbols-outlined">public</span>
+        </a>
+        <a class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary hover:text-white transition-colors" href="#">
+          <span class="material-symbols-outlined">mail</span>
+        </a>
+        <a class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary hover:text-white transition-colors" href="#">
+          <span class="material-symbols-outlined">call</span>
+        </a>
+      </div>
+      <p class="font-body-md opacity-80 mt-8">© 2026 Gerontology Excellence Uganda Ltd Ministries. Empowering Wisdom, Renewing Purpose.</p>
+    </div>
+  </div>
+</footer>
+<aside id="did-you-know-widget" class="did-you-know-widget" role="region" aria-label="Did you know facts about ageing" aria-hidden="true">
+  <div class="did-you-know-card">
+    <div class="did-you-know-elder" aria-hidden="true">
+      <svg viewBox="0 0 120 150" focusable="false">
+        <circle cx="60" cy="75" r="60" fill="#ffdcc4"/>
+        <path d="M12 146c4-29 21-45 48-45s44 16 48 45" fill="#002734"/>
+        <path d="M48 91h24v22H48z" fill="#d89e78"/>
+        <ellipse cx="60" cy="61" rx="31" ry="38" fill="#e8b993"/>
+        <path d="M29 56c-3-24 10-39 31-39s35 15 31 40l-9-10-10-14-12 8-13-6-10 16z" fill="#c5cdd0"/>
+        <path d="M30 54c-8 9-7 21-2 26l5-8M90 54c8 9 7 21 2 26l-5-8" fill="#c5cdd0"/>
+        <path d="M43 57h13m8 0h13" stroke="#51433c" stroke-width="2.5" stroke-linecap="round"/>
+        <rect x="36" y="58" width="22" height="16" rx="7" fill="none" stroke="#40515a" stroke-width="3"/>
+        <rect x="62" y="58" width="22" height="16" rx="7" fill="none" stroke="#40515a" stroke-width="3"/>
+        <path d="M58 65h4" stroke="#40515a" stroke-width="3"/>
+        <circle cx="47" cy="66" r="2" fill="#252525"/>
+        <circle cx="73" cy="66" r="2" fill="#252525"/>
+        <path d="M53 84q7 6 14 0" fill="none" stroke="#8f4e3b" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M39 107l21 13 21-13" fill="#ffffff"/>
+      </svg>
+    </div>
+    <div class="did-you-know-bubble">
+      <button id="did-you-know-close" class="did-you-know-close" type="button" aria-label="Close fact popup">×</button>
+      <p class="did-you-know-heading">Did you know?</p>
+      <p id="did-you-know-fact" class="did-you-know-fact" aria-live="polite"></p>
+    </div>
+  </div>
+</aside>
+<button id="did-you-know-open" class="did-you-know-launcher" type="button" hidden>
+  <span class="material-symbols-outlined" aria-hidden="true">psychology_alt</span>Did you know?
+</button>
+</body></html>

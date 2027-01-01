@@ -1,0 +1,11 @@
+{
+  "_instructions": "Add products to the products array. Each product needs category (books, digital, shirts, capes, or other), name, description, and price. Add an optional image path for a public display image. Do not add a link or path to paid digital files; deliver those manually after payment is confirmed.",
+  "_example_product": {
+    "category": "digital",
+    "name": "Your digital item title",
+    "description": "A short description of the item.",
+    "price": "Contact for price",
+    "image": "Images/your-item-cover.jpg"
+  },
+  "products": []
+}

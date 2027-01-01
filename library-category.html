@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Browse books, digital resources, apparel, and other G'ADR items." />
+    <title>Library collection | Gerontology Excellence Uganda Ltd Ministries</title>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@1,8..60,200..900;1,8..60,200..900&family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="bg-background text-on-background font-body-md overflow-x-hidden">
+    <header class="fixed top-0 z-50 w-full bg-surface shadow-sm relative">
+      <div class="flex justify-between items-center w-full px-4 py-3 max-w-container-max mx-auto md:px-8 md:py-4">
+        <a class="site-brand-link" href="index.html" aria-label="Gerontology Excellence Uganda Ltd Ministries home">
+          <img class="site-logo" src="Images/geroex-official-logo.png" alt="GEROEX Global official logo" />
+          <span class="site-brand"><span>Gerontology Excellence</span><small>Uganda Ltd Ministries</small></span>
+        </a>
+        <button id="mobile-menu-button" class="xl:hidden inline-flex items-center justify-center rounded-lg border border-outline/20 p-2 text-on-surface hover:bg-surface-container-high transition-colors" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+        <nav id="mobile-menu" class="hidden absolute top-full left-0 right-0 bg-surface shadow-lg border-t border-surface-container-high xl:static xl:flex xl:shadow-none xl:border-none xl:bg-transparent px-4 py-4 xl:px-0 xl:py-0">
+          <div class="flex flex-col gap-4 xl:flex-row xl:items-center xl:gap-8">
+            <a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary transition-colors" href="index.html">Home</a>
+            <a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary transition-colors" href="training.html">Training</a>
+            <a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary transition-colors" href="registration.html">Registration</a>
+            <a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary transition-colors" href="payments.html">Payments</a>
+            <a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary transition-colors" href="gallery.html">Gallery</a>
+            <a class="font-body-lg text-body-lg text-secondary border-b-2 border-secondary pb-1" href="library.html" aria-current="page">Library</a>
+            <a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary transition-colors" href="About.html">About Us</a>
+          </div>
+        </nav>
+        <a href="registration.html" class="hidden md:inline-flex bg-secondary text-on-secondary px-6 py-2 rounded-lg font-label-lg active:scale-95 transition-transform">Register</a>
+      </div>
+    </header>
+
+    <main class="pt-12 md:pt-24">
+      <section class="py-16 md:py-20 bg-primary text-white">
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+          <a class="inline-flex items-center gap-2 text-secondary-fixed hover:text-white" href="library.html">
+            <span class="material-symbols-outlined" aria-hidden="true">arrow_back</span>Back to Library
+          </a>
+          <p id="category-description" class="font-label-lg text-secondary-fixed uppercase tracking-widest mt-8">Browse the collection</p>
+          <h1 id="category-title" class="font-display-lg text-display-lg-mobile md:text-display-lg mt-3">Library collection</h1>
+        </div>
+      </section>
+
+      <section class="py-16 md:py-20 bg-surface-container-low">
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+          <div id="product-list" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" aria-live="polite">
+            <p id="catalog-status" class="text-on-surface-variant">Loading items...</p>
+          </div>
+          <div class="mt-12 rounded-2xl bg-white p-8 shadow-sm">
+            <h2 class="font-headline-md text-headline-md text-primary mb-3">Interested in an item?</h2>
+            <p class="text-on-surface-variant mb-6">Ask the team about current prices, payment, and delivery. Digital items are sent after payment is confirmed.</p>
+            <div class="flex flex-wrap gap-4">
+              <a class="inline-flex items-center gap-2 bg-secondary text-white px-6 py-3 rounded-lg font-label-lg" href="tel:+256772872427">
+                <span class="material-symbols-outlined" aria-hidden="true">call</span>Call +256 772 872 427
+              </a>
+              <a class="inline-flex items-center gap-2 border border-outline/30 text-primary px-6 py-3 rounded-lg font-label-lg hover:bg-surface-container-low" href="mailto:info@gadr-training.ug?subject=Library%20order%20inquiry">
+                <span class="material-symbols-outlined" aria-hidden="true">mail</span>Email the team
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-primary py-12 text-white">
+      <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter text-center">
+        <p class="site-brand site-brand-footer"><span>Gerontology Excellence</span><small>Uganda Ltd Ministries</small></p>
+        <a class="inline-block mt-4 text-white/80 hover:text-white underline transition-all" href="mailto:info@gadr-training.ug">info@gadr-training.ug</a>
+      </div>
+    </footer>
+    <script src="library-category.js"></script>
+  </body>
+</html>

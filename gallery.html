@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Photos and moments from G'ADR Gerontology programs." />
+    <title>Gallery | Gerontology Excellence Uganda Ltd Ministries</title>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,200..900;1,200..900&family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="script.js"></script>
+    <script src="gallery.js"></script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="bg-background text-on-background font-body-md overflow-x-hidden">
+    <header class="fixed top-0 z-50 w-full bg-surface shadow-sm relative">
+      <div class="flex justify-between items-center w-full px-4 py-3 max-w-container-max mx-auto md:px-8 md:py-4">
+        <a class="site-brand-link" href="index.html" aria-label="Gerontology Excellence Uganda Ltd Ministries home">
+          <img class="site-logo" src="Images/geroex-official-logo.png" alt="GEROEX Global official logo" />
+          <span class="site-brand"><span>Gerontology Excellence</span><small>Uganda Ltd Ministries</small></span>
+        </a>
+        <button id="mobile-menu-button" class="xl:hidden inline-flex items-center justify-center rounded-lg border border-outline/20 p-2 text-on-surface hover:bg-surface-container-high transition-colors" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+        <nav id="mobile-menu" class="hidden absolute top-full left-0 right-0 bg-surface shadow-lg border-t border-surface-container-high xl:static xl:flex xl:shadow-none xl:border-none xl:bg-transparent px-4 py-4 xl:px-0 xl:py-0">
+          <div class="flex flex-col gap-4 xl:flex-row xl:items-center xl:gap-8">
+            <a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary transition-colors" href="index.html">Home</a>
+            <a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary transition-colors" href="training.html">Training</a>
+            <a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary transition-colors" href="registration.html">Registration</a>
+            <a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary transition-colors" href="payments.html">Payments</a>
+            <a class="font-body-lg text-body-lg text-secondary border-b-2 border-secondary pb-1" href="gallery.html" aria-current="page">Gallery</a>
+            <a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary transition-colors" href="library.html">Library</a>
+            <a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary transition-colors" href="About.html">About Us</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="pt-12 md:pt-24">
+      <section class="pt-8 pb-4 md:pt-10 md:pb-6 bg-primary text-white">
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+          <span class="text-secondary-fixed font-label-lg uppercase tracking-widest">G'ADR in action</span>
+          <h1 class="font-display-lg text-display-lg-mobile md:text-display-lg mt-4 mb-6">Program Gallery</h1>
+          <p class="font-body-lg text-white/80 max-w-2xl">See moments from our training, gatherings, and community programs. Select a photo to view it larger with its caption.</p>
+        </div>
+      </section>
+
+      <section class="pt-4 pb-12 md:pt-6 md:pb-16 bg-surface-container-low">
+        <div data-no-reveal class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+            <!-- To add a photo: upload it to Images/ in GitHub, then copy a card and update its image path, alt text, and caption. -->
+            <figure class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm">
+              <button class="gallery-open w-full text-left" type="button" data-gallery-image="Images/photo1.jpeg" aria-label="View larger: G'ADR training graduates gather for a group photo">
+                <img class="w-full h-64 object-cover" src="Images/photo1.jpeg" alt="G'ADR training graduates gather for a group photo" loading="lazy" />
+              </button>
+              <figcaption class="p-5 text-on-surface-variant">G'ADR training graduates gather for a group photo.</figcaption>
+            </figure>
+            <figure class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm">
+              <button class="gallery-open w-full text-left" type="button" data-gallery-image="Images/photo2.jpeg" aria-label="View larger: Participants gather in a training room">
+                <img class="w-full h-64 object-cover" src="Images/photo2.jpeg" alt="Participants gather in a training room" loading="lazy" />
+              </button>
+              <figcaption class="p-5 text-on-surface-variant">Participants gather during a G'ADR training session.</figcaption>
+            </figure>
+            <figure class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm">
+              <button class="gallery-open w-full text-left" type="button" data-gallery-image="Images/photo3.jpeg" aria-label="View larger: G'ADR Board of Trustees gathered indoors">
+                <img class="w-full h-64 object-cover" src="Images/photo3.jpeg" alt="Members of the G'ADR Board of Trustees gathered indoors" loading="lazy" />
+              </button>
+              <figcaption class="p-5 text-on-surface-variant">The G'ADR Board of Trustees gathers for a meeting.</figcaption>
+            </figure>
+            <figure class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm">
+              <button class="gallery-open w-full text-left" type="button" data-gallery-image="Images/photo4.jpeg" aria-label="View larger: A speaker addresses participants during a session">
+                <img class="w-full h-64 object-cover" src="Images/photo4.jpeg" alt="A speaker addresses participants during a session" loading="lazy" />
+              </button>
+              <figcaption class="p-5 text-on-surface-variant">A speaker shares information during a group session.</figcaption>
+            </figure>
+            <figure class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm">
+              <button class="gallery-open w-full text-left" type="button" data-gallery-image="Images/photo5.jpeg" aria-label="View larger: Participants share refreshments at a program gathering">
+                <img class="w-full h-64 object-cover" src="Images/photo5.jpeg" alt="Participants share refreshments at a program gathering" loading="lazy" />
+              </button>
+              <figcaption class="p-5 text-on-surface-variant">Participants connect over refreshments during a program gathering.</figcaption>
+            </figure>
+            <figure class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm">
+              <button class="gallery-open w-full text-left" type="button" data-gallery-image="Images/photo6.jpeg" aria-label="View larger: The second G'ADR training cohort at Makerere University">
+                <img class="w-full h-64 object-cover" src="Images/photo6.jpeg" alt="The second G'ADR training cohort at Makerere University" loading="lazy" />
+              </button>
+              <figcaption class="p-5 text-on-surface-variant">The second G'ADR training cohort at Makerere University.</figcaption>
+            </figure>
+            <figure class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm">
+              <button class="gallery-open relative w-full text-left" type="button" data-gallery-image="Images/photo7.jpeg" aria-label="View larger: Professor Phillip Ntege Buganda, G'ADR Vision Bearer, addresses participants">
+                <img class="w-full h-64 object-cover" src="Images/photo7.jpeg" alt="Professor Phillip Ntege Buganda, G'ADR Vision Bearer, addresses participants from the lectern" loading="lazy" />
+                <span class="absolute top-3 left-3 rounded-full bg-secondary text-white px-3 py-1 text-sm font-bold shadow">Vision Bearer</span>
+              </button>
+              <figcaption class="p-5 text-on-surface-variant">Professor Phillip Ntege Buganda, G'ADR Vision Bearer, addresses participants from the lectern.</figcaption>
+            </figure>
+            <figure class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm">
+              <button class="gallery-open w-full text-left" type="button" data-gallery-image="Images/photo8.jpeg" aria-label="View larger: Group photo of Kenyan participants with Professor Phillip Ntege Buganda and Hajji Najja Taha">
+                <img class="w-full h-64 object-cover" src="Images/photo8.jpeg" alt="Group photo of Kenyan participants with Professor Phillip Ntege Buganda and Hajji Najja Taha" loading="lazy" />
+              </button>
+              <figcaption class="p-5 text-on-surface-variant">Group photo of participants from Kenya with Professor Phillip Ntege Buganda and his comrade, Hajji Najja Taha.</figcaption>
+            </figure>
+            <figure class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm">
+              <button class="gallery-open relative w-full text-left" type="button" data-gallery-image="Images/photo9.jpeg" aria-label="View larger: Professor Phillip Ntege Buganda, G'ADR Vision Bearer">
+                <img class="w-full h-64 object-cover" src="Images/photo9.jpeg" alt="Professor Phillip Ntege Buganda, G'ADR Vision Bearer, at a program event" loading="lazy" />
+                <span class="absolute top-3 left-3 rounded-full bg-secondary text-white px-3 py-1 text-sm font-bold shadow">Vision Bearer</span>
+              </button>
+              <figcaption class="p-5 text-on-surface-variant">Professor Phillip Ntege Buganda, G'ADR Vision Bearer, whose vision guides the program.</figcaption>
+            </figure>
+            <figure class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm">
+              <button class="gallery-open w-full text-left" type="button" data-gallery-image="Images/photo10.jpeg" aria-label="View larger: G'ADR training cohort poses for a group photo">
+                <img class="w-full h-64 object-cover" src="Images/photo10.jpeg" alt="G'ADR training cohort poses for a group photo" loading="lazy" />
+              </button>
+              <figcaption class="p-5 text-on-surface-variant">The G'ADR training cohort gathers for a group photo.</figcaption>
+            </figure>
+            <figure class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm">
+              <button class="gallery-open w-full text-left" type="button" data-gallery-image="Images/photo11.jpeg" aria-label="View larger: South Korean members and a Kenyan bishop meet in Kenya">
+                <img class="w-full h-64 object-cover" src="Images/photo11.jpeg" alt="South Korean members and a bishop from Kenya meet in Kenya" loading="lazy" />
+              </button>
+              <figcaption class="p-5 text-on-surface-variant">A meeting in Kenya with members from South Korea and a bishop from Kenya.</figcaption>
+            </figure>
+            <figure class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm">
+              <button class="gallery-open w-full text-left" type="button" data-gallery-image="Images/photo12.jpeg" aria-label="View larger: Participants attend a group learning session">
+                <img class="w-full h-64 object-cover" src="Images/photo12.jpeg" alt="Participants attend a group learning session" loading="lazy" />
+              </button>
+              <figcaption class="p-5 text-on-surface-variant">Participants attend a group learning session.</figcaption>
+            </figure>
+            <figure class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm">
+              <button class="gallery-open w-full text-left" type="button" data-gallery-image="Images/photo13.jpeg" aria-label="View larger: Two program guests greet one another">
+                <img class="w-full h-64 object-cover" src="Images/photo13.jpeg" alt="Two program guests greet one another" loading="lazy" />
+              </button>
+              <figcaption class="p-5 text-on-surface-variant">Program guests share a greeting at a community gathering.</figcaption>
+            </figure>
+            <figure class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm">
+              <button class="gallery-open w-full text-left" type="button" data-gallery-image="Images/photo14.jpeg" aria-label="View larger: Community and university representatives gather indoors">
+                <img class="w-full h-64 object-cover" src="Images/photo14.jpeg" alt="Community and university representatives gather indoors" loading="lazy" />
+              </button>
+              <figcaption class="p-5 text-on-surface-variant">Community and university representatives gather together.</figcaption>
+            </figure>
+            <figure class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm">
+              <button class="gallery-open w-full text-left" type="button" data-gallery-image="Images/photo15.jpeg" aria-label="View larger: Participants and guests gather outside a program venue">
+                <img class="w-full h-64 object-cover" src="Images/photo15.jpeg" alt="Participants and guests gather outside a program venue" loading="lazy" />
+              </button>
+              <figcaption class="p-5 text-on-surface-variant">Participants and guests gather outside a program venue.</figcaption>
+            </figure>
+            <figure class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm">
+              <button class="gallery-open w-full text-left" type="button" data-gallery-image="Images/photo16.jpeg" aria-label="View larger: Program participants and guests pose for a group photo">
+                <img class="w-full h-64 object-cover" src="Images/photo16.jpeg" alt="Program participants and guests pose for a group photo" loading="lazy" />
+              </button>
+              <figcaption class="p-5 text-on-surface-variant">Program participants and guests pose together for a photo.</figcaption>
+            </figure>
+            <figure class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm">
+              <button class="gallery-open w-full text-left" type="button" data-gallery-image="Images/photo17.jpeg" aria-label="View larger: Program guests gather during an event">
+                <img class="w-full h-64 object-cover" src="Images/photo17.jpeg" alt="Program guests gather during an event" loading="lazy" />
+              </button>
+              <figcaption class="p-5 text-on-surface-variant">Guests gather during a G'ADR program event.</figcaption>
+            </figure>
+            <figure class="gallery-card bg-white rounded-2xl overflow-hidden shadow-sm">
+              <button class="gallery-open relative w-full text-left" type="button" data-gallery-image="Images/trainings.jpg" aria-label="View larger: Professor Phillip Ntege Buganda leads a training session">
+                <img class="w-full h-64 object-cover" src="Images/trainings.jpg" alt="Professor Phillip Ntege Buganda leads a training session for participants" loading="lazy" />
+                <span class="absolute top-3 left-3 rounded-full bg-secondary text-white px-3 py-1 text-sm font-bold shadow">Vision Bearer</span>
+              </button>
+              <figcaption class="p-5 text-on-surface-variant">Professor Phillip Ntege Buganda leads a training session for participants.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <dialog id="gallery-lightbox" class="gallery-lightbox" aria-labelledby="gallery-lightbox-caption">
+      <button class="gallery-lightbox-close" type="button" aria-label="Close enlarged photo">Close</button>
+      <img id="gallery-lightbox-image" src="" alt="" />
+      <p id="gallery-lightbox-caption" class="text-on-surface-variant"></p>
+    </dialog>
+
+    <footer class="bg-primary py-12 text-white">
+      <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter text-center">
+        <p class="site-brand site-brand-footer"><span>Gerontology Excellence</span><small>Uganda Ltd Ministries</small></p>
+        <p class="mt-2 text-white/70">Empowering wisdom, renewing purpose, and advocating for dignified aging.</p>
+      </div>
+    </footer>
+  </body>
+</html>
